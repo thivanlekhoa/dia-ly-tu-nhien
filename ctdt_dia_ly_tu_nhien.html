@@ -1,0 +1,2141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chương trình Đào tạo Đại học ngành Địa lý Tự nhiên (7440217) | Trường ĐH TN&MT Hà Nội</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        emerald: {
+                            600: '#059669',
+                            700: '#047857',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            scroll-behavior: smooth;
+        }
+        .badge-h {
+            background-color: #dbeafe;
+            color: #1e40af;
+            font-weight: 700;
+        }
+        .badge-m {
+            background-color: #fef3c7;
+            color: #92400e;
+            font-weight: 600;
+        }
+        .filter-btn.active {
+            background-color: #0284c7 !important;
+            color: #ffffff !important;
+            border-color: #0284c7 !important;
+        }
+        @media print {
+            .no-print { display: none !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-600 to-emerald-600 flex items-center justify-center text-white shadow-md">
+                        <i class="fa-solid fa-earth-asia text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-slate-900 leading-tight text-sm sm:text-base">KHOA TÀI NGUYÊN NƯỚC</div>
+                        <div class="text-xs text-slate-500 font-medium">Trường Đại học Tài nguyên và Môi trường Hà Nội</div>
+                    </div>
+                </div>
+                
+                <nav class="hidden xl:flex items-center space-x-1 text-sm font-semibold">
+                    <a href="#co-cau" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-sky-600 hover:bg-slate-100 transition">Cơ cấu 125 TC</a>
+                    <a href="#dinh-huong" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-sky-600 hover:bg-slate-100 transition">Căn cứ NQ57</a>
+                    <a href="#po-plo" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-sky-600 hover:bg-slate-100 transition">Mục tiêu & CĐR</a>
+                    <a href="#khung-ctdt" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-sky-600 hover:bg-slate-100 transition">Khung CTĐT vs6</a>
+                    <a href="#giang-vien" class="px-2.5 py-1.5 rounded-lg text-sky-700 bg-sky-50 hover:bg-sky-100 transition"><i class="fa-solid fa-users-gear mr-1"></i> Phân công ĐCCT</a>
+                    <a href="#doi-sanh" class="px-2.5 py-1.5 rounded-lg text-slate-600 hover:text-sky-600 hover:bg-slate-100 transition">CTĐT Đối sánh</a>
+                    <a href="#khao-sat" class="px-2.5 py-1.5 rounded-lg text-emerald-700 bg-emerald-50 hover:bg-emerald-100 transition"><i class="fa-solid fa-clipboard-question mr-1"></i> Khảo sát</a>
+                </nav>
+
+                <div class="flex items-center space-x-2">
+                    <a href="khaosatnguoihoc.html" class="inline-flex items-center px-3 py-1.5 text-xs font-semibold text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200 rounded-lg transition" title="Bảng hỏi khảo sát ý kiến người học">
+                        <i class="fa-solid fa-user-graduate mr-1.5"></i> KS Người học
+                    </a>
+                    <a href="khaosatchuyengia.html" class="inline-flex items-center px-3 py-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 rounded-lg transition" title="Bảng hỏi khảo sát chuyên gia và nhà tuyển dụng">
+                        <i class="fa-solid fa-user-tie mr-1.5"></i> KS Chuyên gia
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Header -->
+    <section class="relative bg-gradient-to-br from-slate-900 via-sky-950 to-slate-900 text-white py-14 sm:py-20 overflow-hidden">
+        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/20 text-sky-300 text-xs sm:text-sm font-medium border border-sky-400/30 mb-5">
+                <i class="fa-solid fa-certificate"></i> Mã ngành: 7440217 • Cập nhật Bản dự thảo mới nhất (vs6 - 2026)
+            </div>
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-4">
+                CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC<br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-teal-300 to-emerald-400">
+                    NGÀNH ĐỊA LÝ TỰ NHIÊN (PHYSICAL GEOGRAPHY)
+                </span>
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 max-w-4xl mx-auto mb-8 font-light leading-relaxed">
+                Định hướng: <strong class="text-white font-semibold">Địa lý Ứng dụng liên ngành – Tích hợp Khoa học Hệ thống Trái đất, An ninh Tài nguyên & Công nghệ Địa tin học, Trí tuệ nhân tạo (GeoAI)</strong>. Tích hợp tinh thần Nghị quyết 57-NQ/TW của Bộ Chính trị và Thông tư 54/2026/TT-BGDĐT.
+            </p>
+            
+            <!-- Quick Stat Badges -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto text-left">
+                <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10">
+                    <div class="text-xs text-sky-200 font-medium">Khối lượng tích lũy</div>
+                    <div class="text-2xl font-bold text-white mt-1">125 <span class="text-sm font-normal text-slate-300">Tín chỉ</span></div>
+                    <div class="text-[11px] text-emerald-300 mt-1">96 BB (76.8%) + 29 Tự chọn</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10">
+                    <div class="text-xs text-sky-200 font-medium">Thời gian & Văn bằng</div>
+                    <div class="text-2xl font-bold text-white mt-1">4.0 <span class="text-sm font-normal text-slate-300">Năm (8 HK)</span></div>
+                    <div class="text-[11px] text-sky-300 mt-1">Cử nhân Địa lý Tự nhiên</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10">
+                    <div class="text-xs text-sky-200 font-medium">Tỷ lệ Tiến sĩ cơ hữu</div>
+                    <div class="text-2xl font-bold text-white mt-1">53.8%</div>
+                    <div class="text-[11px] text-emerald-300 mt-1">7 TS/PGS (Đảm bảo TT 54 >50%)</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10">
+                    <div class="text-xs text-sky-200 font-medium">Phân cấp Quản lý</div>
+                    <div class="text-2xl font-bold text-white mt-1">2 <span class="text-sm font-normal text-slate-300">Bộ môn</span></div>
+                    <div class="text-[11px] text-teal-300 mt-1">BM Nước mặt & BM Nước dưới đất</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
+
+        <!-- ========================================== -->
+        <!-- SECTION 1: CƠ CẤU KHỐI KIẾN THỨC VÀ NGUYÊN TẮC PHÂN CÔNG ĐCCT (vs6) -->
+        <!-- ========================================== -->
+        <section id="co-cau" class="scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold text-sky-600 tracking-wider uppercase bg-sky-100 px-3 py-1 rounded-full">Khung Chương Trình vs6</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">CƠ CẤU KHỐI KIẾN THỨC & NGUYÊN TẮC PHÂN CÔNG</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">Tổng thể chương trình 125 tín chỉ được chuẩn hóa theo Điều 7 & Điều 11 Thông tư 54/2026/TT-BGDĐT với sự phân cấp quản lý rành mạch giữa các đơn vị đào tạo.</p>
+            </div>
+
+            <!-- 4 Knowledge Blocks Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+                <!-- Card 1: GDĐC -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-sm">I</span>
+                        <span class="text-xs font-bold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200">38 TC</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Giáo dục Đại cương</h3>
+                    <p class="text-xs text-slate-500 mb-3">32 TC Bắt buộc + 6 TC Tự chọn</p>
+                    <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                        <li>Lý luận chính trị & Pháp luật: 13 TC</li>
+                        <li>Khoa học cơ bản (Toán, Lý, Hóa): 8 TC</li>
+                        <li>Ngoại ngữ & Tin học đại cương: 8 TC</li>
+                        <li>Kiến thức bổ trợ & Kỹ năng số: 9 TC</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: CSN -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="w-8 h-8 rounded-lg bg-teal-100 text-teal-700 flex items-center justify-center font-bold text-sm">II.1</span>
+                        <span class="text-xs font-bold text-teal-800 bg-teal-50 px-2.5 py-0.5 rounded-full border border-teal-200">15 TC</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Cơ sở Ngành</h3>
+                    <p class="text-xs text-slate-500 mb-3">9 TC Bắt buộc + 6 TC Tự chọn</p>
+                    <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                        <li>Cơ sở địa lý tự nhiên, Sông ngòi VN: 5 TC</li>
+                        <li>Khí hậu - Thủy văn, Thủy địa hóa: 4 TC</li>
+                        <li>Phương pháp NCKH: 2 TC</li>
+                        <li>Khai thác CSDL không gian, Địa mạo, Địa chất: 6 TC</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Cốt lõi -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-bold text-sm">II.2</span>
+                        <span class="text-xs font-bold text-sky-800 bg-sky-50 px-2.5 py-0.5 rounded-full border border-sky-200">62 TC</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Cốt lõi Ngành</h3>
+                    <p class="text-xs text-slate-500 mb-3">45 TC Bắt buộc + 17 TC Tự chọn</p>
+                    <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                        <li>Tài nguyên nước mặt, Nước ngầm, Tương tác: 8 TC</li>
+                        <li>Quy hoạch lưu vực sông & Hạ tầng xanh: 5 TC</li>
+                        <li>Tin học ứng dụng, Dữ liệu không gian, GeoAI: 8 TC</li>
+                        <li>Tai biến thiên nhiên, BĐKH, Thực tập nghề: 24 TC</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: KLTN -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-sm">II.3</span>
+                        <span class="text-xs font-bold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200">10 TC</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Khóa Luận Tốt Nghiệp</h3>
+                    <p class="text-xs text-slate-500 mb-3">10 TC Bắt buộc (300 giờ TH/DA)</p>
+                    <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                        <li>Khóa luận tốt nghiệp Cử nhân Địa lý tự nhiên: 10 TC</li>
+                        <li>(Hoặc tích lũy các học phần thay thế chuyên sâu theo quy định của Trường)</li>
+                        <li>Hội đồng GV Khoa TNN và chuyên gia đối tác hướng dẫn, chấm phản biện</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Callout: Phân cấp quản lý chuyên môn -->
+            <div class="bg-gradient-to-r from-sky-50 via-teal-50 to-emerald-50 rounded-2xl border border-sky-200 p-6 sm:p-7 shadow-sm">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl shrink-0 shadow-md">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-base sm:text-lg">Nguyên tắc Phân công Biên soạn Đề cương Chi tiết (ĐCCT)</h4>
+                        <p class="text-xs sm:text-sm text-slate-700 mt-1 leading-relaxed">
+                            <strong>Khoa Tài nguyên nước chịu trách nhiệm toàn diện đối với 46 học phần chuyên môn của ngành:</strong> bao gồm các môn có mã <strong><code class="text-sky-700 bg-white px-1.5 py-0.5 rounded border border-sky-300">TNNM</code></strong> (do Bộ môn Tài nguyên nước mặt phụ trách), mã <strong><code class="text-emerald-700 bg-white px-1.5 py-0.5 rounded border border-emerald-300">TNTĐ</code></strong> (do Bộ môn Tài nguyên nước dưới đất phụ trách) và các học phần liên môn <strong><code class="text-indigo-700 bg-white px-1.5 py-0.5 rounded border border-indigo-300">TNTM</code></strong>.<br>
+                            Toàn bộ 21 học phần đại cương và khoa học cơ bản ngoài ngành (<code class="text-slate-600 bg-white px-1 py-0.5 rounded border">LCML</code>, <code class="text-slate-600 bg-white px-1 py-0.5 rounded border">LCPL</code>, <code class="text-slate-600 bg-white px-1 py-0.5 rounded border">KĐTO</code>, <code class="text-slate-600 bg-white px-1 py-0.5 rounded border">KĐVL</code>, <code class="text-slate-600 bg-white px-1 py-0.5 rounded border">NNTA</code>, <code class="text-slate-600 bg-white px-1 py-0.5 rounded border">CTKU</code>, <code class="text-slate-600 bg-white px-1 py-0.5 rounded border">MTQM</code>, <code class="text-slate-600 bg-white px-1 py-0.5 rounded border">TBTĐ</code>...) do các Khoa Lý luận chính trị, KHCB, Ngoại ngữ, CNTT, Môi trường, Trắc địa của Trường trực tiếp biên soạn và giảng dạy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 2: ĐỊNH HƯỚNG QUỐC GIA & CĂN CỨ PHÁP LÝ -->
+        <!-- ========================================== -->
+        <section id="dinh-huong" class="scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold text-emerald-600 tracking-wider uppercase bg-emerald-100 px-3 py-1 rounded-full">Điểm tựa Pháp lý & Lý luận</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">HỆ THỐNG CĂN CỨ CHIẾN LƯỢC QUỐC GIA</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">Đề án mở ngành được thiết lập vững chắc trên 3 tầng văn kiện của Đảng, Chính phủ và Bộ GD&ĐT.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- NQ 57 -->
+                <div class="bg-white p-6 rounded-2xl border border-sky-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Nghị quyết 57-NQ/TW (Đột phá KHCN & CĐS)</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                        Đột phá phát triển khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia; đào tạo nguồn nhân lực làm chủ dữ liệu lớn không gian thời gian và trí tuệ nhân tạo (GeoAI).
+                    </p>
+                    <div class="text-xs font-semibold text-sky-800 bg-sky-50 p-2.5 rounded-lg border border-sky-100">
+                        ➔ Ánh xạ CTĐT: Chuẩn hóa học phần <strong>Khoa học Dữ liệu Không gian và GeoAI (TNTĐ169)</strong> và <strong>Tin học ứng dụng trong ĐLTN (TNTĐ164)</strong>.
+                    </div>
+                </div>
+
+                <!-- TT 54 -->
+                <div class="bg-white p-6 rounded-2xl border border-emerald-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-file-shield"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Thông tư 54/2026/TT-BGDĐT (Chuẩn CTĐT ĐH)</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                        Quy định chuẩn chương trình đào tạo đại học: Điều 7(2)(a) bắt buộc chuẩn đầu ra năng lực số và trí tuệ nhân tạo (AI); Điều 11 quy định giảng viên có học vị Tiến sĩ giảng dạy tối thiểu 50% khối kiến thức ngành.
+                    </p>
+                    <div class="text-xs font-semibold text-emerald-800 bg-emerald-50 p-2.5 rounded-lg border border-emerald-100">
+                        ➔ Ánh xạ CTĐT: 100% tuân thủ Điều 7 (PLO4, PLO5); Tỷ lệ Tiến sĩ cơ hữu Khoa đạt 53.8% (7 TS/PGS đảm nhiệm >60% tín chỉ cốt lõi).
+                    </div>
+                </div>
+
+                <!-- NQ 24 & NQ 120 -->
+                <div class="bg-white p-6 rounded-2xl border border-amber-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-cloud-sun-rain"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Nghị quyết 24-NQ/TW & NQ 120/NQ-CP (Thuận thiên)</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                        Chủ động ứng phó biến đổi khí hậu, quản trị tài nguyên theo lưu vực và tiếp cận phát triển bền vững "thuận thiên", bảo đảm an ninh sinh thái cảnh quan vùng đồng bằng và đới bờ.
+                    </p>
+                    <div class="text-xs font-semibold text-amber-800 bg-amber-50 p-2.5 rounded-lg border border-amber-100">
+                        ➔ Ánh xạ CTĐT: Các học phần <strong>Tác động BĐKH đến hệ thống tự nhiên (TNTM135)</strong>, <strong>Quy hoạch lưu vực sông (TNNM156)</strong> và <strong>Bảo vệ hệ sinh thái nước (TNNM161)</strong>.
+                    </div>
+                </div>
+
+                <!-- Luật TNN 2023 -->
+                <div class="bg-white p-6 rounded-2xl border border-indigo-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-faucet-drip"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Luật Tài nguyên nước 2023 & An ninh nguồn nước</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                        Quản trị tổng hợp tài nguyên nước theo lưu vực sông, phục hồi nguồn nước suy thoái, bảo đảm an ninh nguồn nước quốc gia và phòng chống tai biến sụt lún, hạn mặn.
+                    </p>
+                    <div class="text-xs font-semibold text-indigo-800 bg-indigo-50 p-2.5 rounded-lg border border-indigo-100">
+                        ➔ Ánh xạ CTĐT: <strong>Tương tác nước mặt – nước dưới đất (TNTĐ161)</strong>, <strong>Chính sách quản lý TNN (TNTM142)</strong> và <strong>An ninh nguồn nước lưu vực sông nội địa</strong>.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 3: MỤC TIÊU & CHUẨN ĐẦU RA (POs - PLOs THEO BẢN VS6) -->
+        <!-- ========================================== -->
+        <section id="po-plo" class="scroll-mt-20">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold text-sky-600 tracking-wider uppercase bg-sky-100 px-3 py-1 rounded-full">Chuẩn Đầu Ra OBE vs6</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">MỤC TIÊU (4 POs) VÀ CHUẨN ĐẦU RA (7 PLOs)</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">Được cập nhật chính xác theo Bảng 2, Bảng 3 và Bảng 4 của Bản dự thảo CTĐT vs6.</p>
+            </div>
+
+            <!-- 4 POs Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-sky-700 bg-sky-100 px-2.5 py-0.5 rounded-full">PO1: Kiến thức nền tảng & Liên ngành</span>
+                    <p class="text-xs sm:text-sm text-slate-700 mt-2.5 leading-relaxed">
+                        Có kiến thức cơ bản về lý luận chính trị, pháp luật, quốc phòng an ninh, giáo dục thể chất, khoa học xã hội, khoa học tự nhiên phục vụ giải quyết các vấn đề trong lĩnh vực liên quan đến địa lý tự nhiên.
+                    </p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">PO2: Quy luật Địa lý & An ninh nguồn nước</span>
+                    <p class="text-xs sm:text-sm text-slate-700 mt-2.5 leading-relaxed">
+                        Có kiến thức nền tảng về các quy luật địa lý để phân tích, đánh giá quá trình tương tác, biến đổi của các thành phần trong hệ thống tự nhiên; có kiến thức về quy hoạch và quản lý tài nguyên thiên nhiên trên nền tảng bảo đảm an ninh nguồn nước.
+                    </p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-indigo-700 bg-indigo-100 px-2.5 py-0.5 rounded-full">PO3: Công nghệ, Thiết bị hiện đại & GeoAI</span>
+                    <p class="text-xs sm:text-sm text-slate-700 mt-2.5 leading-relaxed">
+                        Có kỹ năng làm chủ các công nghệ, thiết bị hiện đại và trí tuệ nhân tạo trong đánh giá hệ thống tài nguyên thiên nhiên, đề xuất giải pháp quản lý tổng hợp, an ninh nguồn nước và phòng chống giảm nhẹ thiên tai; có kỹ năng thuyết trình, báo cáo và phản biện.
+                    </p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-full">PO4: Tự chủ, Đạo đức & Phát triển sau Đại học</span>
+                    <p class="text-xs sm:text-sm text-slate-700 mt-2.5 leading-relaxed">
+                        Có năng lực tự chủ, có đạo đức và trách nhiệm nghề nghiệp để thích nghi với môi trường làm việc trong lĩnh vực chuyên môn; có khả năng đổi mới sáng tạo, ý thức phục vụ cộng đồng và có thể tiếp tục học tập ở trình độ cao hơn.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Mapping Matrix Table -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden mb-8">
+                <div class="px-6 py-4 bg-slate-100 border-b border-slate-200">
+                    <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
+                        <i class="fa-solid fa-table-cells text-sky-600"></i> Ma trận Ánh xạ 2 chiều giữa 4 POs và 7 PLOs (Bản vs6)
+                    </h3>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-slate-50 text-slate-700 font-bold border-b border-slate-200">
+                            <tr>
+                                <th class="p-3.5 min-w-[300px]">Mục tiêu đào tạo (POs)</th>
+                                <th class="p-3 text-center text-xs">PLO1<br><span class="font-normal text-slate-500">KHTN/XH</span></th>
+                                <th class="p-3 text-center text-xs">PLO2<br><span class="font-normal text-slate-500">Quy luật ĐL</span></th>
+                                <th class="p-3 text-center text-xs">PLO3<br><span class="font-normal text-slate-500">QH & An ninh TNN</span></th>
+                                <th class="p-3 text-center text-xs">PLO4<br><span class="font-normal text-sky-600 font-semibold">Công cụ số & AI</span></th>
+                                <th class="p-3 text-center text-xs">PLO5<br><span class="font-normal text-sky-600 font-semibold">Làm chủ GeoAI</span></th>
+                                <th class="p-3 text-center text-xs">PLO6<br><span class="font-normal text-slate-500">Báo cáo/Phản biện</span></th>
+                                <th class="p-3 text-center text-xs">PLO7<br><span class="font-normal text-slate-500">Tự chủ/Đạo đức</span></th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900 text-xs sm:text-sm">
+                                    PO1: Kiến thức cơ bản, lý luận chính trị, KH tự nhiên & xã hội
+                                </td>
+                                <td class="p-3 text-center"><span class="badge-h px-2.5 py-1 rounded-md text-xs">H</span></td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900 text-xs sm:text-sm">
+                                    PO2: Quy luật địa lý, tương tác hệ thống & an ninh nguồn nước
+                                </td>
+                                <td class="p-3 text-center"><span class="badge-m px-2.5 py-1 rounded-md text-xs">M</span></td>
+                                <td class="p-3 text-center"><span class="badge-h px-2.5 py-1 rounded-md text-xs">H</span></td>
+                                <td class="p-3 text-center"><span class="badge-h px-2.5 py-1 rounded-md text-xs">H</span></td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900 text-xs sm:text-sm">
+                                    PO3: Làm chủ công nghệ số, thiết bị hiện đại, GeoAI & kỹ năng phản biện
+                                </td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center"><span class="badge-m px-2.5 py-1 rounded-md text-xs">M</span></td>
+                                <td class="p-3 text-center"><span class="badge-h px-2.5 py-1 rounded-md text-xs">H</span></td>
+                                <td class="p-3 text-center"><span class="badge-h px-2.5 py-1 rounded-md text-xs">H</span></td>
+                                <td class="p-3 text-center"><span class="badge-h px-2.5 py-1 rounded-md text-xs">H</span></td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900 text-xs sm:text-sm">
+                                    PO4: Năng lực tự chủ, đạo đức nghề nghiệp, đổi mới sáng tạo & học tập suốt đời
+                                </td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center text-slate-300">-</td>
+                                <td class="p-3 text-center"><span class="badge-m px-2.5 py-1 rounded-md text-xs">M</span></td>
+                                <td class="p-3 text-center"><span class="badge-h px-2.5 py-1 rounded-md text-xs">H</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 4: BẢNG KHUNG CTĐT 125 TC (67 MÔN THEO BẢN VS6) -->
+        <!-- ========================================== -->
+        <section id="khung-ctdt" class="scroll-mt-20">
+            <div class="border-b border-slate-200 pb-4 mb-6">
+                <div class="flex items-center gap-2 text-sky-700 text-xs sm:text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-layer-group"></i> Toàn bộ 67 Học phần theo Bản vs6
+                </div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">KHUNG CHƯƠNG TRÌNH ĐÀO TẠO 125 TÍN CHỈ</h2>
+                <p class="text-slate-600 text-sm mt-1">Tích hợp đầy đủ thông tin số tín chỉ, lý thuyết, thực hành, phân loại Bộ môn phụ trách và Giảng viên được phân công biên soạn Đề cương chi tiết (ĐCCT).</p>
+            </div>
+
+            <!-- Controls: Search & Filters -->
+            <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm mb-6 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+                
+                <!-- Search input -->
+                <div class="relative flex-1">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                    <input type="text" id="courseSearch" placeholder="Tìm theo tên học phần, mã học phần, giảng viên, bộ môn..." class="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition">
+                </div>
+
+                <!-- Filter buttons -->
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                    <button onclick="filterTable('all')" class="filter-btn active px-3 py-2 rounded-xl font-semibold border border-slate-200 transition">Tất cả (67)</button>
+                    <button onclick="filterTable('bb')" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-3 py-2 rounded-xl font-semibold border border-transparent transition">Bắt buộc (96 TC)</button>
+                    <button onclick="filterTable('tc')" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-3 py-2 rounded-xl font-semibold border border-transparent transition">Tự chọn (29 TC)</button>
+                    <button onclick="filterTable('nnm')" class="filter-btn bg-sky-50 text-sky-800 hover:bg-sky-100 px-3 py-2 rounded-xl font-semibold border border-sky-200 transition">BM Nước mặt (TNNM)</button>
+                    <button onclick="filterTable('ntd')" class="filter-btn bg-emerald-50 text-emerald-800 hover:bg-emerald-100 px-3 py-2 rounded-xl font-semibold border border-emerald-200 transition">BM Nước dưới đất (TNTĐ)</button>
+                    <button onclick="filterTable('ngoai')" class="filter-btn bg-slate-100 text-slate-600 hover:bg-slate-200 px-3 py-2 rounded-xl font-semibold border border-transparent transition">Ngoài Khoa</button>
+                </div>
+            </div>
+
+            <!-- Table Courses -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm" id="coursesTable">
+                        <thead class="bg-slate-100 text-slate-700 font-bold border-b border-slate-200 text-xs sm:text-sm">
+                            <tr>
+                                <th class="p-3 w-12 text-center">STT</th>
+                                <th class="p-3 w-28">Mã HP</th>
+                                <th class="p-3 min-w-[260px]">Tên học phần</th>
+                                <th class="p-3 text-center w-12">TC</th>
+                                <th class="p-3 text-center w-12">LT</th>
+                                <th class="p-3 text-center w-12">TH</th>
+                                <th class="p-3 w-24 text-center">Tính chất</th>
+                                <th class="p-3 w-44">Bộ môn / Đơn vị</th>
+                                <th class="p-3 min-w-[220px]">Giảng viên phụ trách biên soạn ĐCCT</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-xs sm:text-sm" id="coursesBody">
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">I</span> KHỐI KIẾN THỨC GIÁO DỤC ĐẠI CƯƠNG (38 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">1.1</span> Kiến thức lý luận chính trị, pháp luật đại cương, giáo dục thể chất, quốc phòng an ninh (13 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="1 LCML101 Triết học Mác - Lênin Khoa Lý luận chính trị GV Khoa Lý luận chính trị".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">1</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">LCML101</td>
+            <td class="p-3 font-medium text-slate-900">
+                Triết học Mác - Lênin
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">45</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Lý luận chính trị</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="2 LCML102 Kinh tế Chính trị Mác – Lê nin Khoa Lý luận chính trị GV Khoa Lý luận chính trị".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">2</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">LCML102</td>
+            <td class="p-3 font-medium text-slate-900">
+                Kinh tế Chính trị Mác – Lê nin
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Lý luận chính trị</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="3 LCML103 Chủ nghĩa xã hội khoa học Khoa Lý luận chính trị GV Khoa Lý luận chính trị".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">3</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">LCML103</td>
+            <td class="p-3 font-medium text-slate-900">
+                Chủ nghĩa xã hội khoa học
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Lý luận chính trị</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="4 LCTT101 Tư tưởng Hồ Chí Minh Khoa Lý luận chính trị GV Khoa Lý luận chính trị".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">4</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">LCTT101</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tư tưởng Hồ Chí Minh
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Lý luận chính trị</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="5 LCLS101 Lịch sử Đảng Cộng sản Việt Nam Khoa Lý luận chính trị GV Khoa Lý luận chính trị".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">5</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">LCLS101</td>
+            <td class="p-3 font-medium text-slate-900">
+                Lịch sử Đảng Cộng sản Việt Nam
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Lý luận chính trị</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="6 LCPL101 Pháp luật đại cương Khoa Lý luận chính trị GV Khoa Lý luận chính trị".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">6</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">LCPL101</td>
+            <td class="p-3 font-medium text-slate-900">
+                Pháp luật đại cương
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Lý luận chính trị</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">1.2</span> Kiến thức khoa học cơ bản, ngoại ngữ, công nghệ thông tin và kiến thức bổ trợ (25 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">1.2.1</span> Kiến thức khoa học cơ bản (8 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2"></span> Bắt buộc (4 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="7 KĐTO106 Xác suất thống kê Khoa Khoa học cơ bản GV Khoa Khoa học cơ bản".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">7</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KĐTO106</td>
+            <td class="p-3 font-medium text-slate-900">
+                Xác suất thống kê
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Khoa học cơ bản</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="8 KĐHH106 Địa lý kinh tế Khoa Khoa học cơ bản / Kinh tế GV Khoa Khoa học cơ bản".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">8</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KĐHH106</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý kinh tế
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Khoa học cơ bản / Kinh tế</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2"></span> Tự chọn (chọn 6/10 TC) (4 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="9 KĐTO116 Toán ứng dụng Khoa Khoa học cơ bản GV Khoa Khoa học cơ bản".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">9</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KĐTO116</td>
+            <td class="p-3 font-medium text-slate-900">
+                Toán ứng dụng
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Khoa học cơ bản</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="10 KĐVL105 Vật lý ứng dụng Khoa Khoa học cơ bản GV Khoa Khoa học cơ bản".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">10</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KĐVL105</td>
+            <td class="p-3 font-medium text-slate-900">
+                Vật lý ứng dụng
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Khoa học cơ bản</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="11 KĐHH103 Hóa học ứng dụng Khoa Khoa học cơ bản GV Khoa Khoa học cơ bản".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">11</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KĐHH103</td>
+            <td class="p-3 font-medium text-slate-900">
+                Hóa học ứng dụng
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Khoa học cơ bản</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="12 KĐVL108 Đại cương về khoa học trái đất Khoa Khoa học cơ bản GV Khoa Khoa học cơ bản".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">12</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KĐVL108</td>
+            <td class="p-3 font-medium text-slate-900">
+                Đại cương về khoa học trái đất
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Khoa học cơ bản</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">1.2.2</span> Kiến thức ngoại ngữ, công nghệ thông tin (8 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="13 NNTA164 Tiếng Anh 1 Khoa Ngoại ngữ GV Khoa Ngoại ngữ".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">13</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">NNTA164</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tiếng Anh 1
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">35</td>
+            <td class="p-3 text-center text-slate-600">20</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Ngoại ngữ</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="14 NNTA165 Tiếng Anh 2 Khoa Ngoại ngữ GV Khoa Ngoại ngữ".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">14</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">NNTA165</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tiếng Anh 2
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">35</td>
+            <td class="p-3 text-center text-slate-600">20</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Ngoại ngữ</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="15 CTKU101 Tin học đại cương Khoa Công nghệ thông tin GV Khoa Công nghệ thông tin".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">15</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">CTKU101</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tin học đại cương
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Công nghệ thông tin</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">1.2.3</span> Kiến thức bổ trợ (9 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">i</span> Bắt buộc (7 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ngoai" data-search="16 KĐHH108 Kỹ năng nghề nghiệp trong môi trường số Khoa Khoa học cơ bản / CNTT GV Khoa CNTT & KHCB".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">16</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KĐHH108</td>
+            <td class="p-3 font-medium text-slate-900">
+                Kỹ năng nghề nghiệp trong môi trường số
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Khoa học cơ bản / CNTT</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="17 TNTĐ132 Nhập môn Địa lý tự nhiên BM Tài nguyên nước dưới đất TS. Trần Thùy Chi".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">17</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ132</td>
+            <td class="p-3 font-medium text-slate-900">
+                Nhập môn Địa lý tự nhiên
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">60</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thùy Chi</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="18 TNNM146 Tài nguyên thiên nhiên đại cương BM Tài nguyên nước mặt ThS. Thi Văn Lê Khoa".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">18</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM146</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tài nguyên thiên nhiên đại cương
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Thi Văn Lê Khoa</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">ii</span> Tự chọn (Chọn 2/6 TC) (2 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="19 MTQM102 Môi trường và phát triển Khoa Môi trường GV Khoa Môi trường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">19</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">MTQM102</td>
+            <td class="p-3 font-medium text-slate-900">
+                Môi trường và phát triển
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Môi trường</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="20 MTQM104 Tăng trưởng xanh và bền vững Khoa Môi trường GV Khoa Môi trường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">20</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">MTQM104</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tăng trưởng xanh và bền vững
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Môi trường</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="21 KTKH142 Chuyển đổi số tài nguyên và môi trường Khoa Kinh tế / Viện KT-KH GV Khoa Kinh tế TN&MT".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">21</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">KTKH142</td>
+            <td class="p-3 font-medium text-slate-900">
+                Chuyển đổi số tài nguyên và môi trường
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa Kinh tế / Viện KT-KH</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">II</span> KIẾN THỨC CƠ SỞ NGÀNH VÀ CỐT LÕI NGÀNH (87 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">2.1</span> Kiến thức cơ sở ngành (15 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">2.1.1</span> Bắt buộc (9 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="22 TNNM147 Cơ sở địa lý tự nhiên BM Tài nguyên nước mặt ThS. Vũ Đức Mạnh / TS. Hoàng Thị Nguyệt Minh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">22</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM147</td>
+            <td class="p-3 font-medium text-slate-900">
+                Cơ sở địa lý tự nhiên
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Vũ Đức Mạnh / TS. Hoàng Thị Nguyệt Minh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="23 TNNM148 Địa lý sông ngòi Việt Nam BM Tài nguyên nước mặt TS. Lê Thị Thường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">23</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM148</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý sông ngòi Việt Nam
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Lê Thị Thường</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="24 TNTĐ153 Phương pháp nghiên cứu khoa học BM Tài nguyên nước dưới đất TS. Trần Thành Lê".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">24</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ153</td>
+            <td class="p-3 font-medium text-slate-900">
+                Phương pháp nghiên cứu khoa học
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thành Lê</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="25 TNNM149 Khí hậu và thủy văn đại cương BM Tài nguyên nước mặt TS. Hoàng Thị Nguyệt Minh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">25</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM149</td>
+            <td class="p-3 font-medium text-slate-900">
+                Khí hậu và thủy văn đại cương
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Hoàng Thị Nguyệt Minh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="26 TNTĐ134 Thuỷ địa hoá BM Tài nguyên nước dưới đất TS. Lê Việt Hùng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">26</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ134</td>
+            <td class="p-3 font-medium text-slate-900">
+                Thuỷ địa hoá
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Lê Việt Hùng</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">2.1.2</span> Tự chọn (6 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="27 TNTĐ154 Khai thác dữ liệu không gian BM Tài nguyên nước dưới đất ThS. Phùng Thị Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">27</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ154</td>
+            <td class="p-3 font-medium text-slate-900">
+                Khai thác dữ liệu không gian
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">ThS. Phùng Thị Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="28 TNTĐ155 Cơ sở dữ liệu địa lý BM Tài nguyên nước dưới đất ThS. Phùng Thị Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">28</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ155</td>
+            <td class="p-3 font-medium text-slate-900">
+                Cơ sở dữ liệu địa lý
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">ThS. Phùng Thị Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="29 TNTĐ156 Thực hành cơ sở dữ liệu địa lý BM Tài nguyên nước dưới đất ThS. Phùng Thị Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">29</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ156</td>
+            <td class="p-3 font-medium text-slate-900">
+                Thực hành cơ sở dữ liệu địa lý <span class="text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-1.5 py-0.5 rounded font-semibold ml-1">Thực tập (**)</span>
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">60</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">ThS. Phùng Thị Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="30 TNNM150 Quản lý tài nguyên môi trường nước BM Tài nguyên nước mặt ThS. Thi Văn Lê Khoa".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">30</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM150</td>
+            <td class="p-3 font-medium text-slate-900">
+                Quản lý tài nguyên môi trường nước
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Thi Văn Lê Khoa</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="31 TNTĐ157 Địa chất cơ sở BM Tài nguyên nước dưới đất TS. Tạ Thị Thoảng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">31</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ157</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa chất cơ sở
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Tạ Thị Thoảng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="32 TNTĐ158 Địa mạo học đại cương BM Tài nguyên nước dưới đất TS. Trần Thành Lê / TS. Tạ Thị Thoảng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">32</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ158</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa mạo học đại cương
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thành Lê / TS. Tạ Thị Thoảng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ngoai" data-search="33 TBTĐ135 Trắc địa đại cương Khoa CNTT Địa không gian GV Khoa Trắc địa - Bản đồ & GIS".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">33</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TBTĐ135</td>
+            <td class="p-3 font-medium text-slate-900">
+                Trắc địa đại cương
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 text-xs font-medium">Khoa CNTT Địa không gian</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="text-slate-400 italic text-xs">Đơn vị ngoài Khoa phụ trách</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">2.2</span> Cốt lõi ngành (62 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">2.2.1</span> Bắt buộc (45 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="34 TNNM151 Địa lý ứng dụng BM Tài nguyên nước mặt ThS. Vũ Đức Mạnh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">34</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM151</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý ứng dụng
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Vũ Đức Mạnh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="35 TNNM152 Địa lý và biến đổi khí hậu BM Tài nguyên nước mặt TS. Hoàng Thị Nguyệt Minh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">35</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM152</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý và biến đổi khí hậu
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Hoàng Thị Nguyệt Minh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="36 TNTĐ159 Đánh giá tai biến thiên nhiên BM Tài nguyên nước dưới đất TS. Lê Việt Hùng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">36</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ159</td>
+            <td class="p-3 font-medium text-slate-900">
+                Đánh giá tai biến thiên nhiên
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Lê Việt Hùng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="37 TNNM153 Địa lý tự nhiên Việt Nam và phân vùng sinh thái. BM Tài nguyên nước mặt ThS. Nguyễn Thị Bích Ngọc / TS. Trần Thành Lê".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">37</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM153</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý tự nhiên Việt Nam và phân vùng sinh thái.
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Thị Bích Ngọc / TS. Trần Thành Lê</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="38 TNNM154 Tài nguyên nước mặt BM Tài nguyên nước mặt TS. Lê Thị Thường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">38</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM154</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tài nguyên nước mặt
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Lê Thị Thường</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="39 TNTĐ160 Tài nguyên nước dưới đất BM Tài nguyên nước dưới đất PGS.TS Phạm Quý Nhân".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">39</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ160</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tài nguyên nước dưới đất
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">PGS.TS Phạm Quý Nhân</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="40 TNTĐ161 Tương tác nước mặt – nước dưới đất BM Tài nguyên nước dưới đất PGS.TS Phạm Quý Nhân".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">40</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ161</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tương tác nước mặt – nước dưới đất
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">PGS.TS Phạm Quý Nhân</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="41 TNNM155 Địa lý đô thị và quy hoạch hạ tầng xanh BM Tài nguyên nước mặt ThS. Thi Văn Lê Khoa / TS. Trần Thùy Chi".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">41</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM155</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý đô thị và quy hoạch hạ tầng xanh
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Thi Văn Lê Khoa / TS. Trần Thùy Chi</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="42 TNTĐ162 Quản lý dự án môi trường nước BM Tài nguyên nước dưới đất ThS. Phùng Thị Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">42</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ162</td>
+            <td class="p-3 font-medium text-slate-900">
+                Quản lý dự án môi trường nước
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">ThS. Phùng Thị Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="43 TNTĐ163 Tiếng Anh chuyên ngành BM Tài nguyên nước dưới đất TS. Tạ Thị Thoảng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">43</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ163</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tiếng Anh chuyên ngành <span class="text-[10px] bg-sky-50 text-sky-700 border border-sky-200 px-1.5 py-0.5 rounded font-semibold ml-1">Tiếng Anh (*)</span>
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Tạ Thị Thoảng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="44 TNTM142 Chính sách quản lý Tài nguyên và Môi trường nước BM Tài nguyên nước mặt ThS. Nguyễn Thị Thùy Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">44</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTM142</td>
+            <td class="p-3 font-medium text-slate-900">
+                Chính sách quản lý Tài nguyên và Môi trường nước
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Thị Thùy Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="45 TNNM156 Quy hoạch và quản lý tổng hợp lưu vực sông BM Tài nguyên nước mặt TS. Lê Thị Thường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">45</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM156</td>
+            <td class="p-3 font-medium text-slate-900">
+                Quy hoạch và quản lý tổng hợp lưu vực sông
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Lê Thị Thường</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="46 TNTĐ164 Tin học ứng dụng trong địa lý tự nhiên BM Tài nguyên nước dưới đất TS. Trần Thùy Chi / ThS. Thi Văn Lê Khoa".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">46</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ164</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tin học ứng dụng trong địa lý tự nhiên
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">60</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thùy Chi / ThS. Thi Văn Lê Khoa</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="47 TNTM145 Thực hành quy hoạch và quản lý tổng hợp lưu vực sông BM Tài nguyên nước mặt ThS. Nguyễn Đình Hoàng / TS. Lê Thị Thường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">47</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTM145</td>
+            <td class="p-3 font-medium text-slate-900">
+                Thực hành quy hoạch và quản lý tổng hợp lưu vực sông <span class="text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-1.5 py-0.5 rounded font-semibold ml-1">Thực tập (**)</span>
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">60</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Đình Hoàng / TS. Lê Thị Thường</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="48 TNTM135 Tác động biến đổi khí hậu đến hệ thống tự nhiên BM Tài nguyên nước mặt TS. Hoàng Thị Nguyệt Minh / TS. Trần Thành Lê".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">48</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTM135</td>
+            <td class="p-3 font-medium text-slate-900">
+                Tác động biến đổi khí hậu đến hệ thống tự nhiên
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Hoàng Thị Nguyệt Minh / TS. Trần Thành Lê</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="49 TNTĐ169 Khoa học dữ liệu không gian và GeoAI BM Tài nguyên nước dưới đất TS. Trần Thùy Chi".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">49</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ169</td>
+            <td class="p-3 font-medium text-slate-900">
+                Khoa học dữ liệu không gian và GeoAI
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thùy Chi</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb ntd" data-search="50  Mô hình hóa các quá trình địa lý BM Tài nguyên nước dưới đất TS. Lê Việt Hùng / ThS. Thi Văn Lê Khoa".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">50</td>
+            <td class="p-3 font-mono font-semibold text-slate-700"><span class="text-slate-400 italic">Chưa mã</span></td>
+            <td class="p-3 font-medium text-slate-900">
+                Mô hình hóa các quá trình địa lý
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Lê Việt Hùng / ThS. Thi Văn Lê Khoa</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb nnm" data-search="51  Phân tích thống kê BM Tài nguyên nước mặt ThS. Nguyễn Thị Bích Ngọc / TS. Lê Thị Thường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">51</td>
+            <td class="p-3 font-mono font-semibold text-slate-700"><span class="text-slate-400 italic">Chưa mã</span></td>
+            <td class="p-3 font-medium text-slate-900">
+                Phân tích thống kê
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Thị Bích Ngọc / TS. Lê Thị Thường</span></td>
+        </tr>
+
+        <tr class="bg-slate-100 font-bold text-slate-800 section-header-row">
+            <td colspan="9" class="p-3 border-y border-slate-200">
+                <span class="text-sky-700 mr-2">2.2.2</span> Tự chọn (17/….TC) (17 Tín chỉ)
+            </td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="52 TNNM157 Quản lý rủi ro và phòng chống thiên tai BM Tài nguyên nước mặt TS. Hoàng Thị Nguyệt Minh / ThS. Nguyễn Thị Thùy Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">52</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM157</td>
+            <td class="p-3 font-medium text-slate-900">
+                Quản lý rủi ro và phòng chống thiên tai
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">3</td>
+            <td class="p-3 text-center text-slate-600">40</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Hoàng Thị Nguyệt Minh / ThS. Nguyễn Thị Thùy Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="53 TNTĐ165 Lập trình địa không gian BM Tài nguyên nước dưới đất ThS. Phùng Thị Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">53</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ165</td>
+            <td class="p-3 font-medium text-slate-900">
+                Lập trình địa không gian
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">ThS. Phùng Thị Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="54 TNNM158 Quy hoạch phát triển đô thị và nông thôn BM Tài nguyên nước mặt ThS. Nguyễn Đình Hoàng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">54</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM158</td>
+            <td class="p-3 font-medium text-slate-900">
+                Quy hoạch phát triển đô thị và nông thôn
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Đình Hoàng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="55 TNTĐ166 Địa lý vùng lãnh thổ BM Tài nguyên nước dưới đất TS. Trần Thành Lê".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">55</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ166</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý vùng lãnh thổ
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thành Lê</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="56 TNNM159 Quy hoạch và tổ chức lãnh thổ BM Tài nguyên nước mặt ThS. Nguyễn Thị Bích Ngọc".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">56</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM159</td>
+            <td class="p-3 font-medium text-slate-900">
+                Quy hoạch và tổ chức lãnh thổ
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Thị Bích Ngọc</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="57 TNTĐ168 Bảo vệ tài nguyên môi trường nước BM Tài nguyên nước dưới đất TS. Lê Việt Hùng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">57</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ168</td>
+            <td class="p-3 font-medium text-slate-900">
+                Bảo vệ tài nguyên môi trường nước
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Lê Việt Hùng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="58 TNNM160 Địa lý công nghiệp, nông nghiệp và đô thị BM Tài nguyên nước mặt ThS. Nguyễn Thị Thùy Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">58</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM160</td>
+            <td class="p-3 font-medium text-slate-900">
+                Địa lý công nghiệp, nông nghiệp và đô thị
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">15</td>
+            <td class="p-3 text-center text-slate-600">30</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Thị Thùy Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="59 TNTĐ170 Khai thác và sử dụng tài nguyên môi trường nước BM Tài nguyên nước dưới đất PGS.TS Phạm Quý Nhân".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">59</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ170</td>
+            <td class="p-3 font-medium text-slate-900">
+                Khai thác và sử dụng tài nguyên môi trường nước
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">PGS.TS Phạm Quý Nhân</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="60 TNNM161 Bảo vệ và phục hồi hệ sinh thái nước BM Tài nguyên nước mặt TS. Lê Thị Thường".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">60</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM161</td>
+            <td class="p-3 font-medium text-slate-900">
+                Bảo vệ và phục hồi hệ sinh thái nước
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">TS. Lê Thị Thường</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="61 TNNM162 Điều tra tài nguyên thiên nhiên BM Tài nguyên nước mặt ThS. Nguyễn Đình Hoàng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">61</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNNM162</td>
+            <td class="p-3 font-medium text-slate-900">
+                Điều tra tài nguyên thiên nhiên
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">25</td>
+            <td class="p-3 text-center text-slate-600">10</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Nguyễn Đình Hoàng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc nnm" data-search="62  An ninh nguồn nước lưu vực sông nội địa BM Tài nguyên nước mặt ThS. Vũ Đức Mạnh / TS. Hoàng Thị Nguyệt Minh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">62</td>
+            <td class="p-3 font-mono font-semibold text-slate-700"><span class="text-slate-400 italic">Chưa mã</span></td>
+            <td class="p-3 font-medium text-slate-900">
+                An ninh nguồn nước lưu vực sông nội địa
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-water text-[10px]"></i> BM Nước mặt</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-sky-900">ThS. Vũ Đức Mạnh / TS. Hoàng Thị Nguyệt Minh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="63 TNTĐ171 Thực hành khai thác dữ liệu không gian BM Tài nguyên nước dưới đất ThS. Phùng Thị Linh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">63</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ171</td>
+            <td class="p-3 font-medium text-slate-900">
+                Thực hành khai thác dữ liệu không gian <span class="text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-1.5 py-0.5 rounded font-semibold ml-1">Thực tập (**)</span>
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">60</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">ThS. Phùng Thị Linh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="64 TNTĐ172 Thực tập địa lý tự nhiên BM Tài nguyên nước dưới đất TS. Trần Thùy Chi / TS. Tạ Thị Thoảng".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">64</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ172</td>
+            <td class="p-3 font-medium text-slate-900">
+                Thực tập địa lý tự nhiên <span class="text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-1.5 py-0.5 rounded font-semibold ml-1">Thực tập (**)</span>
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">60</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thùy Chi / TS. Tạ Thị Thoảng</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="tc ntd" data-search="65 TNTĐ173 Thực tập địa lý ứng dụng BM Tài nguyên nước dưới đất TS. Trần Thành Lê / ThS. Vũ Đức Mạnh".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">65</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTĐ173</td>
+            <td class="p-3 font-medium text-slate-900">
+                Thực tập địa lý ứng dụng <span class="text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-1.5 py-0.5 rounded font-semibold ml-1">Thực tập (**)</span>
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">2</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">60</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Tự chọn</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-gem text-[10px]"></i> BM Nước dưới đất</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-semibold text-emerald-900">TS. Trần Thành Lê / ThS. Vũ Đức Mạnh</span></td>
+        </tr>
+
+        <tr class="course-item hover:bg-slate-50/80 transition" data-tags="bb tnn" data-search="2.3 TNTM163 Khóa luận tốt nghiệp Khoa Tài nguyên nước Hội đồng GV Khoa TNN (PGS.TS Phạm Quý Nhân chủ trì)".toLowerCase()>
+            <td class="p-3 text-center text-slate-500 font-medium">2.3</td>
+            <td class="p-3 font-mono font-semibold text-slate-700">TNTM163</td>
+            <td class="p-3 font-medium text-slate-900">
+                Khóa luận tốt nghiệp
+            </td>
+            <td class="p-3 text-center font-bold text-slate-800">10</td>
+            <td class="p-3 text-center text-slate-600">0</td>
+            <td class="p-3 text-center text-slate-600">300</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">Bắt buộc</span></td>
+            <td class="p-3"><span class="px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-semibold inline-flex items-center gap-1"><i class="fa-solid fa-building-columns text-[10px]"></i> Khoa TNN</span></td>
+            <td class="p-3 text-xs sm:text-sm"><span class="font-bold text-indigo-900">Hội đồng GV Khoa TNN (PGS.TS Phạm Quý Nhân chủ trì)</span></td>
+        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 5: ĐỘI NGŨ GIẢNG VIÊN VÀ BẢNG PHÂN CÔNG ĐCCT -->
+        <!-- ========================================== -->
+        <section id="giang-vien" class="scroll-mt-20">
+            <div class="border-b border-slate-200 pb-4 mb-8">
+                <div class="flex items-center gap-2 text-sky-700 text-xs sm:text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-users-viewfinder"></i> Nguồn Nhân Lực Khoa Tài Nguyên Nước
+                </div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">ĐỘI NGŨ GIẢNG VIÊN & PHÂN CÔNG BIÊN SOẠN ĐỀ CƯƠNG CHI TIẾT</h2>
+                <p class="text-slate-600 text-sm mt-1">Phân bổ khoa học, cân đối giữa 2 Bộ môn chuyên môn và 13 Thầy/Cô cơ hữu của Khoa theo đúng văn bằng, năng lực nghiên cứu sâu và kinh nghiệm thực tiễn.</p>
+            </div>
+
+            <!-- TAB 1: BỘ MÔN TÀI NGUYÊN NƯỚC MẶT -->
+            <div class="mb-12">
+                <div class="flex items-center gap-3 mb-6 bg-sky-50 border border-sky-200 p-4 rounded-2xl">
+                    <div class="w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center font-bold text-lg">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-lg">BỘ MÔN TÀI NGUYÊN NƯỚC MẶT (07 Giảng viên)</h3>
+                        <p class="text-xs text-sky-800">Phụ trách 21 học phần chuyên ngành (các môn có mã <strong>TNNM</strong>, thực hành lưu vực sông <strong>TNTM</strong> và an ninh nguồn nước).</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <!-- GV 1: Minh -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-full border border-sky-200">Trưởng Bộ môn</span>
+                                <span class="text-xs font-semibold text-slate-400">4 môn • 10 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">TS. Hoàng Thị Nguyệt Minh</h4>
+                            <p class="text-xs text-slate-500 mb-3">TS Khoa học Trái đất (Viện KH KTTV & BĐKH) • ThS Thủy văn (ĐH Thủy Lợi)</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-sky-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-sky-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNNM149:</strong> Khí hậu & thủy văn đại cương (2 TC)</li>
+                                    <li><strong>TNNM152:</strong> Địa lý & biến đổi khí hậu (2 TC)</li>
+                                    <li><strong>TNTM135:</strong> Tác động BĐKH đến HT tự nhiên (3 TC)</li>
+                                    <li><strong>TNNM157:</strong> QL rủi ro & phòng chống thiên tai (3 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 2: Thường -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-full border border-sky-200">Giảng viên chính</span>
+                                <span class="text-xs font-semibold text-slate-400">4 môn • 10 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">TS. Lê Thị Thường</h4>
+                            <p class="text-xs text-slate-500 mb-3">TS Thủy văn học (ĐH Thủy Lợi) • ThS Thủy văn học (ĐH Thủy Lợi)</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-sky-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-sky-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNNM148:</strong> Địa lý sông ngòi Việt Nam (2 TC)</li>
+                                    <li><strong>TNNM154:</strong> Tài nguyên nước mặt (3 TC)</li>
+                                    <li><strong>TNNM156:</strong> QH & QLTH lưu vực sông (3 TC)</li>
+                                    <li><strong>TNNM161:</strong> Bảo vệ & phục hồi HST nước (2 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 3: Khoa -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-full">Giảng viên</span>
+                                <span class="text-xs font-semibold text-slate-400">3 môn • 6 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">ThS. Thi Văn Lê Khoa</h4>
+                            <p class="text-xs text-slate-500 mb-3">ThS Quản lý tổng hợp TNN (ĐH Thủy Lợi) • KS Kỹ thuật TNN</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-sky-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-sky-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNNM146:</strong> Tài nguyên thiên nhiên đại cương (2 TC)</li>
+                                    <li><strong>TNNM150:</strong> QL tài nguyên môi trường nước (2 TC)</li>
+                                    <li><strong>TNNM155:</strong> Địa lý đô thị & QH hạ tầng xanh (2 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 4: Hoàng -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-full">Giảng viên</span>
+                                <span class="text-xs font-semibold text-slate-400">3 môn • 6 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">ThS. Nguyễn Đình Hoàng</h4>
+                            <p class="text-xs text-slate-500 mb-3">ThS Thủy văn học (ĐHKHTN - ĐHQGHN) • KS Kỹ thuật TNN</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-sky-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-sky-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNTM145:</strong> Thực hành QH & QLTH lưu vực sông (2 TC)</li>
+                                    <li><strong>TNNM158:</strong> QH phát triển đô thị & nông thôn (2 TC)</li>
+                                    <li><strong>TNNM162:</strong> Điều tra tài nguyên thiên nhiên (2 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 5: Mạnh -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-full">Giảng viên</span>
+                                <span class="text-xs font-semibold text-slate-400">3 môn • 8 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">ThS. Vũ Đức Mạnh</h4>
+                            <p class="text-xs text-slate-500 mb-3">ThS Thủy văn học (ĐH Thủy Lợi) • Cử nhân Thủy văn học</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-sky-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-sky-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNNM147:</strong> Cơ sở địa lý tự nhiên (3 TC)</li>
+                                    <li><strong>TNNM151:</strong> Địa lý ứng dụng (3 TC)</li>
+                                    <li><strong>An ninh nguồn nước</strong> lưu vực sông nội địa (2 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 6: Bích Ngọc -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-full">Giảng viên</span>
+                                <span class="text-xs font-semibold text-slate-400">3 môn • 6 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">ThS. Nguyễn Thị Bích Ngọc</h4>
+                            <p class="text-xs text-slate-500 mb-3">ThS Thủy văn học (ĐHKHTN - ĐHQGHN) • KS Thủy văn - TNN</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-sky-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-sky-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNNM153:</strong> Địa lý TN Việt Nam & phân vùng ST (2 TC)</li>
+                                    <li><strong>Phân tích thống kê</strong> (2 TC)</li>
+                                    <li><strong>TNNM159:</strong> Quy hoạch & tổ chức lãnh thổ (2 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 7: Thùy Linh -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between md:col-span-2 lg:col-span-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div>
+                                <div class="flex items-center gap-2 mb-1">
+                                    <h4 class="font-bold text-slate-900 text-base">ThS. Nguyễn Thị Thùy Linh</h4>
+                                    <span class="text-xs font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-full">Giảng viên</span>
+                                    <span class="text-xs font-semibold text-slate-400">2 môn • 4 TC</span>
+                                </div>
+                                <p class="text-xs text-slate-500">ThS Quản lý tổng hợp tài nguyên nước (ĐH Thủy Lợi) • KS Kỹ thuật TNN</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2 text-xs">
+                                <span class="bg-sky-50 text-sky-800 border border-sky-200 px-3 py-1.5 rounded-lg font-semibold">
+                                    <strong>TNTM142:</strong> Chính sách QL Tài nguyên & MT nước (2 TC)
+                                </span>
+                                <span class="bg-sky-50 text-sky-800 border border-sky-200 px-3 py-1.5 rounded-lg font-semibold">
+                                    <strong>TNNM160:</strong> Địa lý công nghiệp, nông nghiệp & đô thị (2 TC)
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: BỘ MÔN TÀI NGUYÊN NƯỚC DƯỚI ĐẤT -->
+            <div>
+                <div class="flex items-center gap-3 mb-6 bg-emerald-50 border border-emerald-200 p-4 rounded-2xl">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-lg">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-lg">BỘ MÔN TÀI NGUYÊN NƯỚC DƯỚI ĐẤT (06 Giảng viên)</h3>
+                        <p class="text-xs text-emerald-800">Phụ trách 25 học phần chuyên ngành (các môn có mã <strong>TNTĐ</strong>, mô hình hóa các quá trình địa lý và Khóa luận tốt nghiệp <strong>TNTM163</strong>).</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <!-- GV 8: Chi -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Trưởng Khoa</span>
+                                <span class="text-xs font-semibold text-slate-400">4 môn • 9 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">TS. Trần Thùy Chi</h4>
+                            <p class="text-xs text-slate-500 mb-3">TS Địa lý Tự nhiên (Viện HL Khoa học Trung Quốc - UCAS)</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-emerald-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-emerald-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNTĐ132:</strong> Nhập môn Địa lý tự nhiên (2 TC)</li>
+                                    <li><strong>TNTĐ164:</strong> Tin học ứng dụng trong ĐLTN (3 TC)</li>
+                                    <li><strong>TNTĐ169:</strong> Khoa học DL không gian & GeoAI (2 TC)</li>
+                                    <li><strong>TNTĐ172:</strong> Thực tập địa lý tự nhiên (2 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 9: Lê -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Giảng viên chính</span>
+                                <span class="text-xs font-semibold text-slate-400">4 môn • 8 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">TS. Trần Thành Lê</h4>
+                            <p class="text-xs text-slate-500 mb-3">TS Khoa học Trái đất - Địa lý TNMT (Viện Hàn lâm KHCNVN)</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-emerald-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-emerald-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNTĐ153:</strong> Phương pháp nghiên cứu khoa học (2 TC)</li>
+                                    <li><strong>TNTĐ158:</strong> Địa mạo học đại cương (2 TC)</li>
+                                    <li><strong>TNTĐ166:</strong> Địa lý vùng lãnh thổ (2 TC)</li>
+                                    <li><strong>TNTĐ173:</strong> Thực tập địa lý ứng dụng (2 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 10: Nhân -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Chuyên gia cao cấp</span>
+                                <span class="text-xs font-semibold text-slate-400">4 môn • 7 TC + KLTN</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">PGS.TS Phạm Quý Nhân</h4>
+                            <p class="text-xs text-slate-500 mb-3">Phó Giáo sư, Tiến sĩ Địa chất (Trường ĐH Mỏ - Địa chất)</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-emerald-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-emerald-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNTĐ160:</strong> Tài nguyên nước dưới đất (3 TC)</li>
+                                    <li><strong>TNTĐ161:</strong> Tương tác nước mặt – nước dưới đất (2 TC)</li>
+                                    <li><strong>TNTĐ170:</strong> Khai thác & sử dụng TNMT nước (2 TC)</li>
+                                    <li><strong>TNTM163:</strong> Khóa luận tốt nghiệp (10 TC - Chủ trì)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 11: Hùng -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Giảng viên chính</span>
+                                <span class="text-xs font-semibold text-slate-400">4 môn • 10 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">TS. Lê Việt Hùng</h4>
+                            <p class="text-xs text-slate-500 mb-3">TS Địa chất học (VAST) • ThS Khí quyển & MT nước (ĐH Nantes, Pháp)</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-emerald-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-emerald-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNTĐ134:</strong> Thuỷ địa hoá (2 TC)</li>
+                                    <li><strong>TNTĐ159:</strong> Đánh giá tai biến thiên nhiên (3 TC)</li>
+                                    <li><strong>TNTĐ168:</strong> Bảo vệ tài nguyên môi trường nước (2 TC)</li>
+                                    <li><strong>Mô hình hóa</strong> các quá trình địa lý (3 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 12: Thoảng -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Giảng viên</span>
+                                <span class="text-xs font-semibold text-slate-400">2 môn • 5 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">TS. Tạ Thị Thoảng</h4>
+                            <p class="text-xs text-slate-500 mb-3">TS Địa kỹ thuật & TN Trái đất (AIT Thái Lan) • ĐH Địa chất (ĐHKHTN)</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-emerald-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-emerald-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNTĐ157:</strong> Địa chất cơ sở (2 TC)</li>
+                                    <li><strong>TNTĐ163:</strong> Tiếng Anh chuyên ngành (3 TC)</li>
+                                    <li><em>(Đồng phụ trách TNTĐ158 Địa mạo & TNTĐ172 Thực tập)</em></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GV 13: Phùng Thị Linh -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-full">Giảng viên</span>
+                                <span class="text-xs font-semibold text-slate-400">6 môn • 12 TC</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">ThS. Phùng Thị Linh</h4>
+                            <p class="text-xs text-slate-500 mb-3">ThS Kỹ thuật cơ sở hạ tầng (ĐH Xây dựng) • KS Cấp thoát nước</p>
+                            <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                                <div class="font-bold text-emerald-900 mb-1.5"><i class="fa-solid fa-book-bookmark mr-1 text-emerald-600"></i> Phân công biên soạn ĐCCT:</div>
+                                <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                                    <li><strong>TNTĐ154:</strong> Khai thác dữ liệu không gian (2 TC)</li>
+                                    <li><strong>TNTĐ155 / 156:</strong> Cơ sở DL địa lý & Thực hành (4 TC)</li>
+                                    <li><strong>TNTĐ162:</strong> Quản lý dự án MT nước (2 TC)</li>
+                                    <li><strong>TNTĐ165 / 171:</strong> Lập trình ĐKG & Thực hành (4 TC)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 6: CTĐT ĐỐI SÁNH & THAM KHẢO QUỐC TẾ -->
+        <!-- ========================================== -->
+        <section id="doi-sanh" class="scroll-mt-20">
+            <div class="border-b border-slate-200 pb-4 mb-8">
+                <div class="flex items-center gap-2 text-sky-700 text-xs sm:text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-earth-americas"></i> Chuẩn mực Quốc tế & Benchmark
+                </div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">CÁC CHƯƠNG TRÌNH ĐÀO TẠO ĐỐI SÁNH & THAM KHẢO</h2>
+                <p class="text-slate-600 text-sm mt-1">CTĐT Địa lý Tự nhiên (7440217) tại HUNRE được xây dựng trên cơ sở đối sánh quốc tế sâu rộng, kế thừa có chọn lọc các đại học hàng đầu thế giới (Wageningen, Utrecht, NUS) và đại học trọng điểm Việt Nam (VNU-HUS).</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card 1: Wageningen University (Hà Lan) -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full">
+                                <i class="fa-solid fa-crown mr-1 text-amber-500"></i> Top 1 Thế giới (QS Môi trường)
+                            </span>
+                            <span class="text-xs text-slate-400 font-medium">Hà Lan</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg group-hover:text-sky-600 transition">
+                            Wageningen University & Research (WUR)
+                        </h3>
+                        <p class="text-xs font-semibold text-slate-500 mb-3">BSc/MSc Soil, Water, Atmosphere & Soil Geography and Landscape</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Đại học số 1 thế giới về Nông lâm nghiệp và Khoa học Môi trường. Chương trình nổi tiếng với tư duy tiếp cận hệ thống tổng hợp bề mặt Trái đất (Nước - Đất - Khí quyển) và phương pháp giải quyết vấn đề dựa vào tự nhiên (Nature-based Solutions - NbS).
+                        </p>
+                        <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                            <div class="font-bold text-slate-700 mb-1.5"><i class="fa-solid fa-code-compare mr-1 text-sky-600"></i> Học phần tham khảo tiêu biểu:</div>
+                            <ul class="space-y-1 text-slate-600 list-disc list-inside">
+                                <li><strong>Watershed Management & Modeling</strong> (HWM33306)</li>
+                                <li><strong>Soil Geography and Landscape</strong> (SGL22806)</li>
+                                <li><strong>Advanced Remote Sensing & UAV</strong> (GRS33306)</li>
+                                <li><strong>Living Lab Project</strong> (Academic Consultancy Training)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-col gap-2">
+                        <a href="https://www.wur.nl/en/chair-groups/soil-science-cluster/soil-geography-and-landscape/education" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 py-2.5 px-4 rounded-xl shadow-sm transition">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Xem CTĐT WUR Soil Geography
+                        </a>
+                        <a href="https://www.wur.nl/en/education-programmes/bachelor/soil-water-atmosphere.htm" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 text-[11px] font-medium text-slate-600 hover:text-emerald-700 py-1 transition">
+                            <i class="fa-solid fa-link"></i> Xem BSc Soil, Water, Atmosphere (WUR)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Utrecht University (Hà Lan) -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] font-bold text-sky-700 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-full">
+                                <i class="fa-solid fa-water mr-1 text-sky-500"></i> Top 1 Châu Âu (Địa lý Tự nhiên)
+                            </span>
+                            <span class="text-xs text-slate-400 font-medium">Hà Lan</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg group-hover:text-sky-600 transition">
+                            Utrecht University (UU)
+                        </h3>
+                        <p class="text-xs font-semibold text-slate-500 mb-3">Department of Physical Geography • Earth Surface and Water</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Cơ sở đào tạo Địa lý Tự nhiên số 1 Châu Âu. Đi đầu về Địa mạo sông ngòi đới bờ (Fluvial & Coastal Geomorphology) và mô hình hóa tương tác dòng chảy nước mặt - nước ngầm trong điều kiện biến đổi khí hậu.
+                        </p>
+                        <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                            <div class="font-bold text-slate-700 mb-1.5"><i class="fa-solid fa-code-compare mr-1 text-sky-600"></i> Học phần tham khảo tiêu biểu:</div>
+                            <ul class="space-y-1 text-slate-600 list-disc list-inside">
+                                <li><strong>Fluvial & Coastal Geomorphology</strong> (GEO4-4436)</li>
+                                <li><strong>Hydrological Modeling & SW-GW Interaction</strong> (GEO4-1434)</li>
+                                <li><strong>Landscape Ecology & Nature-based Solutions</strong> (GEO3-2140)</li>
+                                <li><strong>Fieldwork Earth Surface Dynamics</strong> (GEO3-1330)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-col gap-2">
+                        <a href="https://www.uu.nl/en/research/department-of-physical-geography" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 py-2.5 px-4 rounded-xl shadow-sm transition">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Xem Dept. of Physical Geography UU
+                        </a>
+                        <a href="https://students.uu.nl/en/geo/esw/academics/courses" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 text-[11px] font-medium text-slate-600 hover:text-sky-700 py-1 transition">
+                            <i class="fa-solid fa-link"></i> Xem Danh mục Môn học Earth Surface & Water
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: National University of Singapore (NUS) -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-full">
+                                <i class="fa-solid fa-globe mr-1 text-amber-500"></i> Top 5 Thế giới (QS Geography)
+                            </span>
+                            <span class="text-xs text-slate-400 font-medium">Singapore</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg group-hover:text-sky-600 transition">
+                            National University of Singapore (NUS)
+                        </h3>
+                        <p class="text-xs font-semibold text-slate-500 mb-3">Department of Geography • Tropical Environmental Change</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Đại học hàng đầu Châu Á. Khoa Địa lý tập trung đặc thù vào biến động môi trường nhiệt đới gió mùa, ngập lụt đô thị đới bờ, phân tích dữ liệu không gian lớn và giải pháp quy hoạch cảnh quan thích ứng thông minh.
+                        </p>
+                        <div class="p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                            <div class="font-bold text-slate-700 mb-1.5"><i class="fa-solid fa-code-compare mr-1 text-sky-600"></i> Điểm kế thừa trong CTĐT HUNRE:</div>
+                            <ul class="space-y-1 text-slate-600 list-disc list-inside">
+                                <li>Địa mạo học & Thủy văn đới bờ nhiệt đới</li>
+                                <li>Địa lý Đô thị và Quy hoạch Hạ tầng Xanh</li>
+                                <li>Đánh giá rủi ro tai biến khí tượng thủy văn & ngập lụt</li>
+                                <li>Nghiên cứu hiện trường trên lưu vực sông nhiệt đới</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <a href="https://fass.nus.edu.sg/geog/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 text-xs font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 py-2.5 px-4 rounded-xl transition">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Xem Dept. of Geography NUS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4: ĐH Khoa học Tự nhiên - ĐHQG Hà Nội (VNU-HUS) -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] font-bold text-red-700 bg-red-50 border border-red-200 px-2.5 py-1 rounded-full">
+                                <i class="fa-solid fa-landmark mr-1 text-red-500"></i> Cơ sở Đào tạo Địa lý Chuẩn mực Quốc gia
+                            </span>
+                            <span class="text-xs text-slate-400 font-medium">Việt Nam</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg group-hover:text-sky-600 transition">
+                            Trường ĐH Khoa học Tự nhiên - ĐHQG Hà Nội (VNU-HUS)
+                        </h3>
+                        <p class="text-xs font-semibold text-slate-500 mb-3">Khoa Địa lý • Ngành Địa lý Tự nhiên (Mã ngành: 7440217)</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Cái nôi đào tạo ngành Địa lý tự nhiên lớn nhất cả nước. HUNRE kế thừa trọn vẹn khối kiến thức nền tảng Khoa học Trái đất chuẩn quốc gia, đồng thời tạo dựng <strong>bản sắc khác biệt vượt trội của HUNRE</strong>: tập trung vào <strong>mũi nhọn Tài nguyên nước</strong>, <strong>mô hình hóa lưu vực</strong> và <strong>công nghệ địa tin học / GeoAI ứng dụng</strong>.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 p-3 bg-slate-50 rounded-xl mb-4 border border-slate-100 text-xs">
+                            <div>
+                                <div class="font-bold text-slate-700 mb-1"><i class="fa-solid fa-check text-emerald-600 mr-1"></i> Kế thừa chuẩn mực VNU-HUS:</div>
+                                <ul class="space-y-1 text-slate-600 list-disc list-inside">
+                                    <li>Đủ các trụ cột vỏ cảnh quan tự nhiên</li>
+                                    <li>Địa lý Tự nhiên Việt Nam & Phân vùng sinh thái</li>
+                                    <li>Thực địa liên môn nghiêm ngặt</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <div class="font-bold text-slate-700 mb-1"><i class="fa-solid fa-bolt text-amber-500 mr-1"></i> Khác biệt đột phá của HUNRE:</div>
+                                <ul class="space-y-1 text-slate-600 list-disc list-inside">
+                                    <li>Chuyên sâu Nước mặt - Nước ngầm & Mô hình lưu vực</li>
+                                    <li>Đưa GeoAI, Viễn thám vào bắt buộc</li>
+                                    <li>An ninh nguồn nước & Quản lý tai biến</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between flex-wrap gap-2">
+                        <span class="text-xs text-slate-500 font-medium">Đối sánh trực tiếp theo Thông tư 74/2026/TT-BGDĐT</span>
+                        <a href="https://tuyensinh.hus.vnu.edu.vn/dai-hoc/nganh-hoc/dia-ly-quan-ly-dat-dai-v%C3%A0-gisc/dia-ly-tu-nhien" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold text-red-700 bg-red-50 hover:bg-red-100 py-2 px-4 rounded-xl transition">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Xem CTĐT Địa lý Tự nhiên VNU-HUS
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 7: HỆ THỐNG KHẢO SÁT & THAM VẤN Ý KIẾN -->
+        <!-- ========================================== -->
+        <section id="khao-sat" class="scroll-mt-20">
+            <div class="border-b border-slate-200 pb-4 mb-8">
+                <div class="flex items-center gap-2 text-emerald-700 text-xs sm:text-sm font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-clipboard-question"></i> Tham vấn Các bên liên quan
+                </div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">HỆ THỐNG PHIẾU KHẢO SÁT & THAM VẤN Ý KIẾN</h2>
+                <p class="text-slate-600 text-sm mt-1">Để hoàn thiện Đề án mở ngành Địa lý Tự nhiên trình độ Đại học theo quy định của Bộ GD&ĐT, Nhà trường trân trọng lắng nghe ý kiến đóng góp từ Người học tiềm năng và Quý Chuyên gia, Nhà tuyển dụng.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Phiếu 1: Khảo sát Người học -->
+                <div class="bg-gradient-to-br from-white to-sky-50/50 rounded-2xl border-2 border-sky-200 p-6 sm:p-7 shadow-sm hover:shadow-md transition flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-sky-100 rounded-full opacity-40 pointer-events-none"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-sky-800 bg-sky-100 px-3 py-1 rounded-full border border-sky-200">
+                                <i class="fa-solid fa-user-graduate mr-1"></i> Đối tượng: Người học tiềm năng
+                            </span>
+                            <span class="text-xs font-semibold text-slate-500">Mẫu số 01</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Bảng hỏi Lấy ý kiến Người học</h3>
+                        <p class="text-xs font-medium text-sky-700 mb-3">Về nhu cầu theo học ngành Địa lý Tự nhiên (Trình độ Đại học)</p>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-6">
+                            Khảo sát dành cho học sinh THPT, sinh viên, người đi làm nhằm đánh giá mức độ quan tâm đến ngành học, kỳ vọng về chương trình đào tạo, mức học phí và định hướng nghề nghiệp sau khi tốt nghiệp.
+                        </p>
+
+                        <div class="space-y-2.5 mb-6 text-xs text-slate-600">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-sky-600 text-sm"></i> <span>Gồm 3 phần: Thông tin chung, Nhu cầu đào tạo, Ý kiến đóng góp</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-sky-600 text-sm"></i> <span>Thời gian hoàn thành dự kiến: 3 - 5 phút</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-sky-600 text-sm"></i> <span>Dữ liệu được bảo mật và tự động đồng bộ về Google Sheets</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-sky-100 flex flex-col sm:flex-row gap-3">
+                        <a href="khaosatnguoihoc.html" class="flex-1 inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-bold text-white bg-sky-600 hover:bg-sky-700 py-3 px-5 rounded-xl shadow-sm transition">
+                            <i class="fa-solid fa-pen-to-square"></i> Mở Bảng hỏi Trực tuyến
+                        </a>
+                        <a href="Phiếu KS người học.docx" download class="inline-flex items-center justify-center gap-2 text-xs font-semibold text-sky-800 bg-sky-100 hover:bg-sky-200 py-3 px-4 rounded-xl transition">
+                            <i class="fa-solid fa-file-word"></i> Tải file Word (.docx)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Phiếu 2: Khảo sát Chuyên gia & Nhà tuyển dụng -->
+                <div class="bg-gradient-to-br from-white to-emerald-50/50 rounded-2xl border-2 border-emerald-200 p-6 sm:p-7 shadow-sm hover:shadow-md transition flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-emerald-100 rounded-full opacity-40 pointer-events-none"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full border border-emerald-200">
+                                <i class="fa-solid fa-user-tie mr-1"></i> Đối tượng: Chuyên gia & Nhà tuyển dụng
+                            </span>
+                            <span class="text-xs font-semibold text-slate-500">Mẫu số 02</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Bảng hỏi Lấy ý kiến Chuyên gia</h3>
+                        <p class="text-xs font-medium text-emerald-700 mb-3">Về nhu cầu nhân lực & chuẩn đầu ra ngành Địa lý Tự nhiên</p>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-6">
+                            Khảo sát dành cho các nhà khoa học, giảng viên, chuyên gia tại các viện nghiên cứu, cơ quan quản lý nhà nước (Bộ/Sở TN&MT, Cục QLTNN) và doanh nghiệp công nghệ địa không gian (GIS, Viễn thám, Drone).
+                        </p>
+
+                        <div class="space-y-2.5 mb-6 text-xs text-slate-600">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-600 text-sm"></i> <span>Gồm 4 phần: Thông tin chuyên gia, Nhu cầu nhân lực, Đánh giá CĐR, Khung CTĐT</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-600 text-sm"></i> <span>Thời gian hoàn thành dự kiến: 5 - 7 phút</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-600 text-sm"></i> <span>Lấy ý kiến chuyên sâu phục vụ hoàn thiện Đề án theo TT 54/2026</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-emerald-100 flex flex-col sm:flex-row gap-3">
+                        <a href="khaosatchuyengia.html" class="flex-1 inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 py-3 px-5 rounded-xl shadow-sm transition">
+                            <i class="fa-solid fa-pen-to-square"></i> Mở Bảng hỏi Chuyên gia
+                        </a>
+                        <a href="Phiếu KS chuyên gia.docx" download class="inline-flex items-center justify-center gap-2 text-xs font-semibold text-emerald-800 bg-emerald-100 hover:bg-emerald-200 py-3 px-4 rounded-xl transition">
+                            <i class="fa-solid fa-file-word"></i> Tải file Word (.docx)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-10 border-t border-slate-800 text-center text-xs">
+        <div class="max-w-7xl mx-auto px-4 space-y-2">
+            <p class="text-slate-300 font-semibold text-sm">KHOA TÀI NGUYÊN NƯỚC - TRƯỜNG ĐẠI HỌC TÀI NGUYÊN VÀ MÔI TRƯỜNG HÀ NỘI</p>
+            <p>Địa chỉ: Số 41A đường Phú Diễn, phường Phú Diễn, quận Bắc Từ Liêm, Hà Nội</p>
+            <p class="text-slate-500">Hệ thống CTĐT cập nhật phiên bản vs6 (2026) • Đã tối ưu phục vụ công bố trên GitHub Pages</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Filter & Search Script -->
+    <script>
+        function filterTable(type) {
+            const rows = document.querySelectorAll('.course-item');
+            const sectionHeaders = document.querySelectorAll('.section-header-row');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            rows.forEach(row => {
+                const tags = row.getAttribute('data-tags') || '';
+                if (type === 'all') {
+                    row.style.display = '';
+                } else if (type === 'bb') {
+                    row.style.display = tags.includes('bb') ? '' : 'none';
+                } else if (type === 'tc') {
+                    row.style.display = tags.includes('tc') ? '' : 'none';
+                } else if (type === 'nnm') {
+                    row.style.display = tags.includes('nnm') ? '' : 'none';
+                } else if (type === 'ntd') {
+                    row.style.display = tags.includes('ntd') ? '' : 'none';
+                } else if (type === 'ngoai') {
+                    row.style.display = tags.includes('ngoai') ? '' : 'none';
+                }
+            });
+
+            // Section headers visible only on all
+            sectionHeaders.forEach(sh => {
+                sh.style.display = (type === 'all') ? '' : 'none';
+            });
+        }
+
+        // Search input
+        document.getElementById('courseSearch').addEventListener('input', function(e) {
+            const term = e.target.value.toLowerCase().trim();
+            const rows = document.querySelectorAll('.course-item');
+            const sectionHeaders = document.querySelectorAll('.section-header-row');
+
+            if (!term) {
+                rows.forEach(row => row.style.display = '');
+                sectionHeaders.forEach(sh => sh.style.display = '');
+                return;
+            }
+
+            sectionHeaders.forEach(sh => sh.style.display = 'none');
+
+            rows.forEach(row => {
+                const searchData = row.getAttribute('data-search') || row.innerText.toLowerCase();
+                row.style.display = searchData.includes(term) ? '' : 'none';
+            });
+        });
+    </script>
+</body>
+</html>
